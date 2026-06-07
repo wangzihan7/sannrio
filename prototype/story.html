@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="phone-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>品牌故事 - 三丽鸥家族</title>
+  <script src="js/phone-layout.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="phone-body" data-page="story">
+  <div class="status-bar dark absolute top-0 left-0 right-0 z-50">
+    <span class="time">9:41</span>
+    <div class="dynamic-island"></div>
+    <div class="icons">
+      <i class="fas fa-signal"></i>
+      <i class="fas fa-wifi"></i>
+      <i class="fas fa-battery-full"></i>
+    </div>
+  </div>
+
+  <div class="app-content no-tab" style="height: calc(var(--phone-height) - var(--status-bar-height));">
+    <!-- 头图 -->
+    <div class="relative h-56">
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80" alt="三丽鸥品牌" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+      <button class="absolute top-14 left-4 w-9 h-9 rounded-full bg-black/30 backdrop-blur flex items-center justify-center text-white icon-btn" data-back aria-label="返回">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="absolute bottom-5 left-5 right-5 text-white">
+        <span class="badge bg-white/20 text-white text-xs mb-2">品牌故事</span>
+        <h1 class="text-2xl font-bold">三丽鸥的诞生</h1>
+      </div>
+    </div>
+
+    <!-- 文章内容 -->
+    <div class="px-5 py-6 -mt-4 bg-white rounded-t-3xl relative">
+      <div class="flex items-center gap-3 mb-5 pb-4 border-b border-gray-100">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&q=80" alt="作者" class="w-10 h-10 rounded-full object-cover">
+        <div>
+          <p class="text-sm font-medium">三丽鸥官方</p>
+          <p class="text-xs text-gray-400">2024年3月15日 · 阅读 8.2k</p>
+        </div>
+        <button class="ml-auto text-pink-400 text-sm font-medium">关注</button>
+      </div>
+
+      <article class="text-sm text-gray-700 leading-relaxed space-y-4">
+        <p>
+          <strong class="text-gray-900">1960年</strong>，创始人辻信太郎在日本山口县创立了三丽鸥（Sanrio），公司名称源自西班牙语 "San"（神圣）和 "Rio"（河流），寓意「神圣的河流」。
+        </p>
+        <p>
+          三丽鸥最初以销售丝绸制品起家，1971年转向礼品行业。1974年，Hello Kitty 的诞生彻底改变了一切——这只没有嘴巴的白色小猫，成为了全球最受欢迎的角色之一。
+        </p>
+
+        <div class="card overflow-hidden my-5">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" alt="三丽鸥文化" class="w-full h-40 object-cover">
+          <p class="text-xs text-gray-400 p-3 text-center">三丽鸥以「社交礼品」为核心理念</p>
+        </div>
+
+        <h3 class="text-base font-bold text-gray-900">核心理念</h3>
+        <p>
+          三丽鸥相信「一件小礼物，可以拉近两个人的心」。每个角色都承载着独特的个性与故事，传递着友谊、善良与快乐的价值观。
+        </p>
+
+        <h3 class="text-base font-bold text-gray-900">全球影响力</h3>
+        <p>
+          如今，三丽鸥拥有超过 400 个角色，业务遍及全球 130 多个国家。从主题乐园到联名合作，三丽鸥文化已经深深融入世界各地粉丝的生活。
+        </p>
+
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="badge badge-pink">#三丽鸥</span>
+          <span class="badge badge-purple">#HelloKitty</span>
+          <span class="badge badge-blue">#社交礼品</span>
+          <span class="badge badge-yellow">#品牌历史</span>
+        </div>
+      </article>
+
+      <!-- 相关推荐 -->
+      <div class="mt-8">
+        <h3 class="font-semibold mb-3">相关阅读</h3>
+        <div class="space-y-3">
+          <div class="flex gap-3 interactive-hover" data-character-id="hello-kitty">
+            <img src="https://images.unsplash.com/photo-1574158622682-e40eeed99830?w=100&q=80" class="w-20 h-16 rounded-xl object-cover flex-shrink-0 avatar-hover">
+            <div>
+              <p class="text-sm font-medium">Hello Kitty 的设计故事</p>
+              <p class="text-xs text-gray-400 mt-1">为什么没有嘴巴？</p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=100&q=80" class="w-20 h-16 rounded-xl object-cover flex-shrink-0">
+            <div>
+              <p class="text-sm font-medium">角色设计哲学</p>
+              <p class="text-xs text-gray-400 mt-1">如何创造一个受欢迎的角色</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

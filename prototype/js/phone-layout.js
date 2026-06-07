@@ -1,0 +1,5 @@
+(function () {
+  if (window.self !== window.top) {
+    document.documentElement.classList.add('in-iframe');
+  }
+})();

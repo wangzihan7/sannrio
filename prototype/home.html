@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="phone-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - 三丽鸥家族</title>
+  <script src="js/phone-layout.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="phone-body" data-page="home">
+  <!-- iOS 状态栏 -->
+  <div class="status-bar light">
+    <span class="time">9:41</span>
+    <div class="dynamic-island"></div>
+    <div class="icons">
+      <i class="fas fa-signal"></i>
+      <i class="fas fa-wifi"></i>
+      <i class="fas fa-battery-full"></i>
+    </div>
+  </div>
+
+  <div class="app-content">
+    <!-- 大标题导航 -->
+    <div class="nav-bar large-title">
+      <h1>三丽鸥家族</h1>
+      <p class="text-sm text-gray-500 mt-1">发现可爱，遇见温暖</p>
+    </div>
+
+    <!-- 搜索入口 -->
+    <div class="px-5 mb-5">
+      <div class="search-box shadow-sm interactive-hover" data-nav="search.html">
+        <i class="fas fa-search"></i>
+        <span>搜索角色、故事...</span>
+      </div>
+    </div>
+
+    <!-- 轮播 Banner -->
+    <div class="px-5 mb-6">
+      <div class="card relative h-44 overflow-hidden interactive-hover" data-character-id="hello-kitty">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80" alt="三丽鸥主题" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-pink-500/70 to-purple-500/50 flex flex-col justify-end p-5">
+          <span class="badge badge-pink mb-2 w-fit">本周推荐</span>
+          <h2 class="text-white text-xl font-bold">Hello Kitty</h2>
+          <p class="text-white/90 text-sm">来自英国的小女孩，三丽鸥最受欢迎的角色</p>
+        </div>
+      </div>
+      <div class="flex justify-center gap-1.5 mt-3">
+        <span class="w-2 h-2 rounded-full bg-pink-400"></span>
+        <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+        <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+      </div>
+    </div>
+
+    <!-- 快捷分类 -->
+    <div class="px-5 mb-2">
+      <h3 class="text-lg font-semibold mb-3">探索分类</h3>
+    </div>
+    <div class="h-scroll mb-6">
+      <div class="flex flex-col items-center gap-2 flex-shrink-0">
+        <div class="w-16 h-16 rounded-2xl bg-pink-100 flex items-center justify-center category-icon interactive-hover">
+          <i class="fas fa-star text-pink-400 text-xl"></i>
+        </div>
+        <span class="text-xs text-gray-600">人气 TOP</span>
+      </div>
+      <div class="flex flex-col items-center gap-2 flex-shrink-0">
+        <div class="w-16 h-16 rounded-2xl bg-purple-100 flex items-center justify-center category-icon interactive-hover">
+          <i class="fas fa-cat text-purple-400 text-xl"></i>
+        </div>
+        <span class="text-xs text-gray-600">猫咪系</span>
+      </div>
+      <div class="flex flex-col items-center gap-2 flex-shrink-0">
+        <div class="w-16 h-16 rounded-2xl bg-blue-100 flex items-center justify-center category-icon interactive-hover">
+          <i class="fas fa-cloud text-blue-400 text-xl"></i>
+        </div>
+        <span class="text-xs text-gray-600">梦幻系</span>
+      </div>
+      <div class="flex flex-col items-center gap-2 flex-shrink-0">
+        <div class="w-16 h-16 rounded-2xl bg-yellow-100 flex items-center justify-center category-icon interactive-hover">
+          <i class="fas fa-dog text-yellow-600 text-xl"></i>
+        </div>
+        <span class="text-xs text-gray-600">动物系</span>
+      </div>
+      <div class="flex flex-col items-center gap-2 flex-shrink-0">
+        <div class="w-16 h-16 rounded-2xl bg-green-100 flex items-center justify-center category-icon interactive-hover">
+          <i class="fas fa-frog text-green-500 text-xl"></i>
+        </div>
+        <span class="text-xs text-gray-600">活力系</span>
+      </div>
+    </div>
+
+    <!-- 热门角色 -->
+    <div class="px-5 mb-3 flex justify-between items-center">
+      <h3 class="text-lg font-semibold">热门角色</h3>
+      <span class="text-sm text-pink-400 font-medium interactive-link" data-nav="characters.html">查看全部 <i class="fas fa-chevron-right text-xs"></i></span>
+    </div>
+    <div class="h-scroll pb-6">
+      <div class="card w-36 flex-shrink-0 interactive-hover" data-character-id="hello-kitty">
+        <img src="https://images.unsplash.com/photo-1574158622682-e40eeed99830?w=400&q=80" alt="Hello Kitty" class="w-full h-28 object-cover">
+        <div class="p-3">
+          <p class="font-semibold text-sm">Hello Kitty</p>
+          <p class="text-xs text-gray-400">凯蒂猫</p>
+        </div>
+      </div>
+      <div class="card w-36 flex-shrink-0 interactive-hover" data-character-id="my-melody">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&q=80" alt="My Melody" class="w-full h-28 object-cover">
+        <div class="p-3">
+          <p class="font-semibold text-sm">My Melody</p>
+          <p class="text-xs text-gray-400">美乐蒂</p>
+        </div>
+      </div>
+      <div class="card w-36 flex-shrink-0 interactive-hover" data-character-id="kuromi">
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400&q=80" alt="Kuromi" class="w-full h-28 object-cover">
+        <div class="p-3">
+          <p class="font-semibold text-sm">Kuromi</p>
+          <p class="text-xs text-gray-400">库洛米</p>
+        </div>
+      </div>
+      <div class="card w-36 flex-shrink-0 interactive-hover" data-character-id="cinnamoroll">
+        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&q=80" alt="Cinnamoroll" class="w-full h-28 object-cover">
+        <div class="p-3">
+          <p class="font-semibold text-sm">Cinnamoroll</p>
+          <p class="text-xs text-gray-400">玉桂狗</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 今日故事 -->
+    <div class="px-5 mb-6">
+      <h3 class="text-lg font-semibold mb-3">品牌故事</h3>
+      <div class="card p-4 flex gap-4 interactive-hover" data-nav="story.html">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=200&q=80" alt="三丽鸥" class="w-20 h-20 rounded-xl object-cover flex-shrink-0 avatar-hover">
+        <div>
+          <p class="font-semibold text-sm mb-1">三丽鸥的诞生</p>
+          <p class="text-xs text-gray-500 leading-relaxed">1960年，创始人辻信太郎在日本创立了三丽鸥，以「社交礼品」为理念，传递人与人之间的温暖...</p>
+          <span class="text-xs text-pink-400 font-medium mt-2 inline-block">阅读更多 →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部 Tab Bar -->
+  <nav class="tab-bar" data-tab-nav>
+    <a class="tab-item active" data-tab="home" href="home.html"><i class="fas fa-house"></i><span>首页</span></a>
+    <a class="tab-item" data-tab="characters" href="characters.html"><i class="fas fa-users"></i><span>角色</span></a>
+    <a class="tab-item" data-tab="favorites" href="favorites.html"><i class="fas fa-heart"></i><span>收藏</span></a>
+    <a class="tab-item" data-tab="profile" href="profile.html"><i class="fas fa-user"></i><span>我的</span></a>
+  </nav>
+  <script src="js/app.js"></script>
+</body>
+</html>

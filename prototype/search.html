@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="phone-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索 - 三丽鸥家族</title>
+  <script src="js/phone-layout.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="phone-body" data-page="search">
+  <div class="status-bar light">
+    <span class="time">9:41</span>
+    <div class="dynamic-island"></div>
+    <div class="icons">
+      <i class="fas fa-signal"></i>
+      <i class="fas fa-wifi"></i>
+      <i class="fas fa-battery-full"></i>
+    </div>
+  </div>
+
+  <div class="app-content">
+    <!-- 搜索栏 -->
+    <div class="px-5 pt-2 pb-4">
+      <div class="flex items-center gap-3">
+        <div class="flex-1 flex items-center gap-2 bg-gray-100 rounded-xl px-4 py-3">
+          <i class="fas fa-search text-gray-400"></i>
+          <input type="text" value="美乐蒂" class="flex-1 bg-transparent border-none outline-none text-base" placeholder="搜索角色、故事...">
+          <i class="fas fa-circle-xmark text-gray-300"></i>
+        </div>
+        <button class="text-pink-400 font-medium text-base">取消</button>
+      </div>
+    </div>
+
+    <!-- 搜索建议 -->
+    <div class="px-5 mb-6">
+      <p class="text-xs text-gray-400 mb-3 font-medium uppercase tracking-wide">热门搜索</p>
+      <div class="flex flex-wrap gap-2">
+        <span class="px-3 py-1.5 bg-white rounded-full text-sm shadow-sm">Hello Kitty</span>
+        <span class="px-3 py-1.5 bg-white rounded-full text-sm shadow-sm">库洛米</span>
+        <span class="px-3 py-1.5 bg-white rounded-full text-sm shadow-sm">玉桂狗</span>
+        <span class="px-3 py-1.5 bg-white rounded-full text-sm shadow-sm">布丁狗</span>
+        <span class="px-3 py-1.5 bg-white rounded-full text-sm shadow-sm">大眼蛙</span>
+        <span class="px-3 py-1.5 bg-white rounded-full text-sm shadow-sm">双子星</span>
+      </div>
+    </div>
+
+    <!-- 搜索结果 -->
+    <div class="px-5 mb-3">
+      <p class="text-sm text-gray-500">找到 <span class="text-pink-400 font-semibold">3</span> 个相关结果</p>
+    </div>
+
+    <div class="bg-white rounded-2xl mx-5 overflow-hidden shadow-sm mb-6">
+      <div class="list-item interactive-hover" data-character-id="my-melody">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=100&q=80" alt="My Melody" class="w-14 h-14 rounded-xl object-cover avatar-hover">
+        <div class="flex-1">
+          <p class="font-semibold">My Melody</p>
+          <p class="text-xs text-gray-400">美乐蒂 · 戴着粉色兜帽的温柔小兔</p>
+        </div>
+        <i class="fas fa-chevron-right text-gray-300 text-sm"></i>
+      </div>
+      <div class="list-item interactive-hover" data-nav="story.html">
+        <img src="https://images.unsplash.com/photo-1574158622682-e40eeed99830?w=100&q=80" alt="相关故事" class="w-14 h-14 rounded-xl object-cover avatar-hover">
+        <div class="flex-1">
+          <p class="font-semibold">美乐蒂与库洛米</p>
+          <p class="text-xs text-gray-400">故事 · 好朋友还是对手？</p>
+        </div>
+        <i class="fas fa-chevron-right text-gray-300 text-sm"></i>
+      </div>
+      <div class="list-item">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=100&q=80" alt="周边" class="w-14 h-14 rounded-xl object-cover">
+        <div class="flex-1">
+          <p class="font-semibold">美乐蒂主题周边</p>
+          <p class="text-xs text-gray-400">图鉴 · 12 款经典周边介绍</p>
+        </div>
+        <i class="fas fa-chevron-right text-gray-300 text-sm"></i>
+      </div>
+    </div>
+
+    <!-- 最近搜索 -->
+    <div class="px-5">
+      <div class="flex justify-between items-center mb-3">
+        <p class="text-sm font-semibold">最近搜索</p>
+        <button class="text-xs text-gray-400">清除</button>
+      </div>
+      <div class="space-y-0 bg-white rounded-2xl overflow-hidden shadow-sm">
+        <div class="list-item">
+          <i class="fas fa-clock-rotate-left text-gray-300 w-5 text-center"></i>
+          <span class="flex-1 text-sm">Hello Kitty</span>
+          <i class="fas fa-xmark text-gray-300 text-sm"></i>
+        </div>
+        <div class="list-item">
+          <i class="fas fa-clock-rotate-left text-gray-300 w-5 text-center"></i>
+          <span class="flex-1 text-sm">玉桂狗</span>
+          <i class="fas fa-xmark text-gray-300 text-sm"></i>
+        </div>
+        <div class="list-item">
+          <i class="fas fa-clock-rotate-left text-gray-300 w-5 text-center"></i>
+          <span class="flex-1 text-sm">三丽鸥历史</span>
+          <i class="fas fa-xmark text-gray-300 text-sm"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="tab-bar" data-tab-nav>
+    <a class="tab-item" data-tab="home" href="home.html"><i class="fas fa-house"></i><span>首页</span></a>
+    <a class="tab-item" data-tab="characters" href="characters.html"><i class="fas fa-users"></i><span>角色</span></a>
+    <a class="tab-item" data-tab="favorites" href="favorites.html"><i class="fas fa-heart"></i><span>收藏</span></a>
+    <a class="tab-item" data-tab="profile" href="profile.html"><i class="fas fa-user"></i><span>我的</span></a>
+  </nav>
+  <script src="js/app.js"></script>
+</body>
+</html>

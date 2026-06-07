@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="phone-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>角色详情 - 三丽鸥家族</title>
+  <script src="js/phone-layout.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <style>
+    .detail-hero {
+      height: 280px;
+      position: relative;
+      overflow: hidden;
+    }
+    .detail-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .detail-hero .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%);
+    }
+    .info-card {
+      margin-top: -40px;
+      position: relative;
+      z-index: 10;
+      border-radius: 24px 24px 0 0;
+      background: var(--sanrio-bg);
+      padding-top: 24px;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .stat-item {
+      background: #fff;
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(255,143,171,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    @media (hover: hover) {
+      .stat-item:hover {
+        transform: scale(1.04);
+        box-shadow: 0 4px 14px rgba(255,143,171,0.2);
+      }
+      .detail-hero:hover img {
+        transform: scale(1.03);
+      }
+    }
+  </style>
+</head>
+<body class="phone-body" data-page="detail">
+  <div class="status-bar dark absolute top-0 left-0 right-0 z-50">
+    <span class="time">9:41</span>
+    <div class="dynamic-island"></div>
+    <div class="icons">
+      <i class="fas fa-signal"></i>
+      <i class="fas fa-wifi"></i>
+      <i class="fas fa-battery-full"></i>
+    </div>
+  </div>
+
+  <div class="app-content no-tab" style="height: calc(var(--phone-height) - var(--status-bar-height));">
+    <div class="absolute top-14 left-0 right-0 z-40 flex justify-between px-4">
+      <button class="w-9 h-9 rounded-full bg-black/30 backdrop-blur flex items-center justify-center text-white icon-btn" data-back aria-label="返回">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="flex gap-2">
+        <button class="w-9 h-9 rounded-full bg-black/30 backdrop-blur flex items-center justify-center text-white icon-btn" aria-label="分享">
+          <i class="fas fa-share-nodes"></i>
+        </button>
+        <button class="w-9 h-9 rounded-full bg-black/30 backdrop-blur flex items-center justify-center text-pink-300 favorite-btn icon-btn" data-favorite-id="hello-kitty" aria-label="收藏">
+          <i class="far fa-heart"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="detail-hero">
+      <img data-detail="hero" src="https://images.unsplash.com/photo-1574158622682-e40eeed99830?w=800&q=80" alt="角色头图">
+      <div class="overlay"></div>
+    </div>
+
+    <div class="info-card px-5 pb-8">
+      <div class="flex items-start justify-between mb-4">
+        <div>
+          <h1 class="text-2xl font-bold" data-detail="name">Hello Kitty</h1>
+          <p class="text-gray-500 text-sm" data-detail="subtitle">凯蒂猫 · ハローキティ</p>
+        </div>
+        <img data-detail="avatar" src="https://images.unsplash.com/photo-1574158622682-e40eeed99830?w=100&q=80" alt="头像" class="char-avatar w-16 h-16 -mt-10 border-4 avatar-hover">
+      </div>
+
+      <div class="flex gap-2 mb-5 flex-wrap" data-detail="tags">
+        <span class="badge badge-pink">温柔可爱</span>
+        <span class="badge badge-yellow">1974年诞生</span>
+        <span class="badge badge-blue">英国伦敦</span>
+      </div>
+
+      <div class="stat-grid mb-6">
+        <div class="stat-item">
+          <p class="text-lg font-bold text-pink-400" data-detail="age">51</p>
+          <p class="text-xs text-gray-400">岁</p>
+        </div>
+        <div class="stat-item">
+          <p class="text-lg font-bold text-pink-400" data-detail="height">5</p>
+          <p class="text-xs text-gray-400">苹果高</p>
+        </div>
+        <div class="stat-item">
+          <p class="text-lg font-bold text-pink-400" data-detail="weight">3</p>
+          <p class="text-xs text-gray-400">苹果重</p>
+        </div>
+      </div>
+
+      <div class="card p-4 mb-4 interactive-hover">
+        <h3 class="font-semibold mb-2 flex items-center gap-2">
+          <i class="fas fa-book-open text-pink-400"></i> 角色介绍
+        </h3>
+        <p class="text-sm text-gray-600 leading-relaxed" data-detail="intro">
+          Hello Kitty 是一只来自英国伦敦郊区的白色小猫，生日是11月27日。她性格开朗、善良友好，喜欢烘焙和交朋友。左耳戴着母亲送的红色蝴蝶结，是她最标志性的装饰。
+        </p>
+      </div>
+
+      <div class="card p-4 mb-4 interactive-hover">
+        <h3 class="font-semibold mb-3 flex items-center gap-2">
+          <i class="fas fa-sparkles text-purple-400"></i> 性格特点
+        </h3>
+        <div class="flex flex-wrap gap-2" data-detail="traits">
+          <span class="px-3 py-1.5 bg-pink-50 text-pink-500 rounded-full text-xs font-medium">开朗乐观</span>
+          <span class="px-3 py-1.5 bg-purple-50 text-purple-500 rounded-full text-xs font-medium">善良体贴</span>
+          <span class="px-3 py-1.5 bg-blue-50 text-blue-500 rounded-full text-xs font-medium">热爱烘焙</span>
+          <span class="px-3 py-1.5 bg-yellow-50 text-yellow-600 rounded-full text-xs font-medium">喜欢交朋友</span>
+        </div>
+      </div>
+
+      <div class="card p-4 mb-4 interactive-hover">
+        <h3 class="font-semibold mb-3 flex items-center gap-2">
+          <i class="fas fa-people-group text-blue-400"></i> 家族成员
+        </h3>
+        <div class="flex gap-4">
+          <div class="flex flex-col items-center">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=80&q=80" class="w-12 h-12 rounded-full object-cover avatar-hover">
+            <span class="text-xs mt-1 text-gray-500">妈妈</span>
+          </div>
+          <div class="flex flex-col items-center">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=80&q=80" class="w-12 h-12 rounded-full object-cover avatar-hover">
+            <span class="text-xs mt-1 text-gray-500">爸爸</span>
+          </div>
+          <div class="flex flex-col items-center">
+            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=80&q=80" class="w-12 h-12 rounded-full object-cover avatar-hover">
+            <span class="text-xs mt-1 text-gray-500">双胞胎妹妹</span>
+          </div>
+          <div class="flex flex-col items-center">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=80&q=80" class="w-12 h-12 rounded-full object-cover avatar-hover">
+            <span class="text-xs mt-1 text-gray-500">宠物猫</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex gap-3 mt-2">
+        <button class="btn-secondary flex-1 flex items-center justify-center gap-2 favorite-btn" data-favorite-id="hello-kitty">
+          <i class="far fa-heart"></i> 收藏
+        </button>
+        <button class="btn-primary flex-1 flex items-center justify-center gap-2">
+          <i class="fas fa-share"></i> 分享
+        </button>
+      </div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

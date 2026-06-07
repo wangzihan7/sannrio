@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="phone-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>角色 - 三丽鸥家族</title>
+  <script src="js/phone-layout.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="phone-body" data-page="characters">
+  <div class="status-bar light">
+    <span class="time">9:41</span>
+    <div class="dynamic-island"></div>
+    <div class="icons">
+      <i class="fas fa-signal"></i>
+      <i class="fas fa-wifi"></i>
+      <i class="fas fa-battery-full"></i>
+    </div>
+  </div>
+
+  <div class="app-content">
+    <div class="nav-bar large-title">
+      <h1>全部角色</h1>
+      <p class="text-sm text-gray-500 mt-1">共 24 位家族成员</p>
+    </div>
+
+    <div class="segmented-control">
+      <button class="active">全部</button>
+      <button>猫咪</button>
+      <button>兔子</button>
+      <button>其他</button>
+    </div>
+
+    <div class="px-5 grid grid-cols-2 gap-3 pb-6">
+      <div class="card interactive-hover" data-character-id="hello-kitty">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1574158622682-e40eeed99830?w=400&q=80" alt="Hello Kitty" class="w-full h-32 object-cover">
+          <span class="absolute top-2 right-2 badge badge-pink"><i class="fas fa-fire text-[10px] mr-1"></i>人气</span>
+        </div>
+        <div class="p-3">
+          <p class="font-semibold">Hello Kitty</p>
+          <p class="text-xs text-gray-400 mb-2">凯蒂猫 · 1974</p>
+          <div class="flex gap-1">
+            <span class="badge badge-pink text-[10px] py-0.5">温柔</span>
+            <span class="badge badge-yellow text-[10px] py-0.5">可爱</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card interactive-hover" data-character-id="my-melody">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&q=80" alt="My Melody" class="w-full h-32 object-cover">
+        </div>
+        <div class="p-3">
+          <p class="font-semibold">My Melody</p>
+          <p class="text-xs text-gray-400 mb-2">美乐蒂 · 1975</p>
+          <div class="flex gap-1">
+            <span class="badge badge-pink text-[10px] py-0.5">善良</span>
+            <span class="badge badge-purple text-[10px] py-0.5">甜美</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card interactive-hover" data-character-id="kuromi">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400&q=80" alt="Kuromi" class="w-full h-32 object-cover">
+          <span class="absolute top-2 right-2 badge badge-purple"><i class="fas fa-bolt text-[10px] mr-1"></i>个性</span>
+        </div>
+        <div class="p-3">
+          <p class="font-semibold">Kuromi</p>
+          <p class="text-xs text-gray-400 mb-2">库洛米 · 2005</p>
+          <div class="flex gap-1">
+            <span class="badge badge-purple text-[10px] py-0.5">酷飒</span>
+            <span class="badge badge-pink text-[10px] py-0.5">叛逆</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card interactive-hover" data-character-id="cinnamoroll">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&q=80" alt="Cinnamoroll" class="w-full h-32 object-cover">
+        </div>
+        <div class="p-3">
+          <p class="font-semibold">Cinnamoroll</p>
+          <p class="text-xs text-gray-400 mb-2">玉桂狗 · 2001</p>
+          <div class="flex gap-1">
+            <span class="badge badge-blue text-[10px] py-0.5">梦幻</span>
+            <span class="badge badge-pink text-[10px] py-0.5">治愈</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card interactive-hover" data-character-id="pompompurin">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&q=80" alt="Pompompurin" class="w-full h-32 object-cover">
+        </div>
+        <div class="p-3">
+          <p class="font-semibold">Pompompurin</p>
+          <p class="text-xs text-gray-400 mb-2">布丁狗 · 1996</p>
+          <div class="flex gap-1">
+            <span class="badge badge-yellow text-[10px] py-0.5">慵懒</span>
+            <span class="badge badge-pink text-[10px] py-0.5">憨厚</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card interactive-hover" data-character-id="keroppi">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=80" alt="Keroppi" class="w-full h-32 object-cover">
+        </div>
+        <div class="p-3">
+          <p class="font-semibold">Keroppi</p>
+          <p class="text-xs text-gray-400 mb-2">大眼蛙 · 1988</p>
+          <div class="flex gap-1">
+            <span class="badge badge-blue text-[10px] py-0.5">活泼</span>
+            <span class="badge badge-yellow text-[10px] py-0.5">阳光</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="tab-bar" data-tab-nav>
+    <a class="tab-item" data-tab="home" href="home.html"><i class="fas fa-house"></i><span>首页</span></a>
+    <a class="tab-item active" data-tab="characters" href="characters.html"><i class="fas fa-users"></i><span>角色</span></a>
+    <a class="tab-item" data-tab="favorites" href="favorites.html"><i class="fas fa-heart"></i><span>收藏</span></a>
+    <a class="tab-item" data-tab="profile" href="profile.html"><i class="fas fa-user"></i><span>我的</span></a>
+  </nav>
+  <script src="js/app.js"></script>
+</body>
+</html>
